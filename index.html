@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+.bant {
+  position: absolute;
+  left: 0;
+  bottom: 8%;
+  width: 100%;
+  height: 100px;
+  background: #173b91;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.logo {
+  width: 150px;
+  height: 100%;
+  object-fit: contain;
+  flex-shrink: 0;
+  padding: 8px;
+}
+.yazi-alani {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 34px;
+  font-weight: bold;
+}
+.kayan-yazi {
+  display: inline-block;
+  padding-left: 100%;
+  animation: kay 18s linear infinite;
+}
+@keyframes kay {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+</style>
+</head>
+<body>
+<div class="bant">
+  <img class="logo" src="logo.png">
+  <div class="yazi-alani">
+    <div class="kayan-yazi">BURAYA HABER CÜMLESİNİ YAZACAĞIZ</div>
+  </div>
+</div>
+</body>
+</html>
